@@ -2,7 +2,9 @@
 
 The name of this game is Battleship
 <p>Developed by </p>
-Darcy Flood
-Krishna Adhikari
-Nguyen Hoang Trieu   
-Zaid Shakil
+<ul>
+<li>Darcy Flood</li>
+<li>Krishna Adhikari</li>
+<li>Nguyen Hoang Trieu</li>   
+<li>Zaid Shakil</li>
+</ul>
