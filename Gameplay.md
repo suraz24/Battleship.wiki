@@ -7,6 +7,7 @@
 <th>#</th>
 <th>Class of Ship</th>
 <th>Size</th>
+<th>![](http://www.targets.ws/shooting-targets/battleship-target-1.gif)</th>
 </tr>
 <tr>
 <td>1</td>
@@ -30,10 +31,11 @@
 </tr>
 <tr>
 <td>1</td>
-<td>Patrol Boat</td>
+<td>Small Boat</td>
 <td>2</td>
 </tr>
 </table>
+
 <p> Ships can be placed anywhere on the board as long as they:
 <ul>
 <li>Don't Overlap</li>
