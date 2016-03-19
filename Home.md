@@ -1,3 +1,4 @@
+![](http://blog.worldofwarships.com/wp-content/uploads/sites/4/2014/02/banner_guns1.jpg)
 <h1>Welcome to the Battleship wiki!</h1>
 
 The name of this game is Battleship
