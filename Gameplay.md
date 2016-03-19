@@ -1,6 +1,6 @@
 <h1>Gameplay</h1>
 <p>Battleship is a two player game, where each player has two 10x10 grid, with each individual square in the grid being identified by a letter and a number. One grid will show the positions of the player's navy, while the other grid will help the player keep track of where they have shot, and hit, in enemy waters</p>
-![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Battleships_Paper_Game.svg)
+![](http://www.radroadtrips.com/images/battleship_board.jpg)
 <p> The game starts with each player placing down their ships on their "ship" grid. Each player starts off with:</p>
 <table border="1">
 <tr>
