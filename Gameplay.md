@@ -14,12 +14,6 @@
 <td>5</td>
 </tr>
 <tr>
-<p> Ships can be placed anywhere on the board as long as they:
-<ul>
-<li>Don't Overlap</li>
-<li>Aren't placed Horizontally</li>
-<li>Don't Extend past the border of the grid</li> 
-</ul>
 <td>1</td>
 <td>Battleship</td>
 <td>4</td>
@@ -40,3 +34,9 @@
 <td>2</td>
 </tr>
 </table>
+<p> Ships can be placed anywhere on the board as long as they:
+<ul>
+<li>Don't Overlap</li>
+<li>Aren't placed Horizontally</li>
+<li>Don't Extend past the border of the grid</li> 
+</ul>
