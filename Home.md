@@ -8,4 +8,5 @@ The name of this game is Battleship
 <li>Krishna Adhikari</li>
 <li>Nguyen Hoang Trieu</li>   
 <li>Zaid Shakil</li>
+<li>Luke Mackie</li>
 </ul>
