@@ -30,16 +30,10 @@
 <br/>
 <h2>Sounds</h2>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/horrordrone.mp3">Background music</a></p>
-<br/>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/error.wav">Error sound track</a></p>
-<br/>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/hit.wav">Hit sound track</a></p>
-<br/>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/lose.wav">Lose sound track</a></p>
-<br/>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/sink.wav">Sink sound track</a></p>
-<br/>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/watershot.wav">Watershot sound track</a></p>
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/winner.wav">Winner sound track</a></p>
-<br/>
-<br/>
+
