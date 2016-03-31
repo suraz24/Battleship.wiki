@@ -12,4 +12,7 @@
 ![Sketch of battleship board](http://www.wrsw.net/Portals/0/docs/Battleship2015Board.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/board.jpg">Reference of image in GitHub folder</a></p>
 <br/>
+![Board screenshot in game](http://allodspics.rambleon.ru/data/2011-10-16/online-battleship-multiplayer.jpg)
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/boardingame.jpg">Reference of image in GitHub folder</a></p>
+<br/>
 <h2>Sounds</h2>
