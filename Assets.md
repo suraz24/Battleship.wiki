@@ -20,4 +20,8 @@
 ![Multi board](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/multiboard.jpg">Reference of image in GitHub folder</a></p>
 <br/>
+<h3>Setup ships to board</h3>
+![setup ships](http://cdn.makeuseof.com/wp-content/uploads/2010/09/Battleship01.png?0c4e2d)
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/setupships.png">Reference of image in GitHub folder</a></p>
+<br/>
 <h2>Sounds</h2>
