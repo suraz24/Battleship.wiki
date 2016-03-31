@@ -1,9 +1,9 @@
 <h1>Pictures and Sounds about Battleship game</h1>
-![](http://2.bp.blogspot.com/-Z0pKv-GhmJQ/UIkBGeVfK3I/AAAAAAAAA9M/MszpZwpLc7M/s1600/How+to+make+a+Battleship+game+in+Java.jpg)
+![Splash](http://2.bp.blogspot.com/-Z0pKv-GhmJQ/UIkBGeVfK3I/AAAAAAAAA9M/MszpZwpLc7M/s1600/How+to+make+a+Battleship+game+in+Java.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/background.jpg">Reference of image in GitHub folder</a></p>
 <h2>Pictures and Screenshots</h2>
 <h3>Main Menu</h3>
-![](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
+![Menu](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/menu.png">Reference of image in GitHub folder</a></p>
 <h3>Ships</h3>
 ![Five types of ship](http://www.targets.ws/assets/battleship-target-3-small300.gif)
@@ -12,6 +12,7 @@
 ![Sketch of battleship board](http://www.wrsw.net/Portals/0/docs/Battleship2015Board.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/board.jpg">Reference of image in GitHub folder</a></p>
 <br/>
+<p>Board screenshot in game</p>
 ![Board screenshot in game](http://allodspics.rambleon.ru/data/2011-10-16/online-battleship-multiplayer.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/boardingame.jpg">Reference of image in GitHub folder</a></p>
 <br/>
