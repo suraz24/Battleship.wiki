@@ -24,4 +24,8 @@
 ![setup ships](http://cdn.makeuseof.com/wp-content/uploads/2010/09/Battleship01.png?0c4e2d)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/setupships.png">Reference of image in GitHub folder</a></p>
 <br/>
+<h3>End screen</h3>
+![end screen](http://www.howtogeek.com/wp-content/uploads/2010/08/battleshipsgeneralquarters12.png)
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/endscreen.jpg">Reference of image in GitHub folder</a></p>
+<br/>
 <h2>Sounds</h2>
