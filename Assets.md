@@ -3,7 +3,8 @@
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/background.jpg">Reference of image in GitHub folder</a></p>
 <h2>Pictures and Screenshots</h2>
 <h3>Main Menu</h3>
-<p><a href="http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png">Reference of image in GitHub folder</a></p>
+![](http://www.mobygames.com/images/shots/l/597903-battleship-windows-screenshot-main-menu.png)
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/menu.png">Reference of image in GitHub folder</a></p>
 <h3>Ships</h3>
 <h3>Boards</h3>
 <br/>
