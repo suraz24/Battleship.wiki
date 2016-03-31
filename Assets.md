@@ -7,7 +7,7 @@
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/menu.png">Reference of image in GitHub folder</a></p>
 <h3>Ships</h3>
 ![Five types of ship](http://www.targets.ws/assets/battleship-target-3-small300.gif)
-<p><a href="none">Reference of image in GitHub folder</a></p>
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/ships.gif">Reference of image in GitHub folder</a></p>
 <h3>Boards</h3>
 <br/>
 <h2>Sounds</h2>
