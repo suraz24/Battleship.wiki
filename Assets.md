@@ -16,4 +16,7 @@
 ![Board screenshot in game](http://allodspics.rambleon.ru/data/2011-10-16/online-battleship-multiplayer.jpg)
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/boardingame.jpg">Reference of image in GitHub folder</a></p>
 <br/>
+![Multi board](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
+<p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/multiboard.jpg">Reference of image in GitHub folder</a></p>
+<br/>
 <h2>Sounds</h2>
