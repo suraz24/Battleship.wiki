@@ -29,3 +29,7 @@
 <p><a href="https://github.com/suraz24/Battleship/blob/master/Resources/Images/endscreen.jpg">Reference of image in GitHub folder</a></p>
 <br/>
 <h2>Sounds</h2>
+<p>Background music</p>
+<audio controls>
+<source src="https://github.com/suraz24/Battleship/blob/master/Resources/Sounds/horrordrone.mp3" type="audio/mpeg">
+</audio>
