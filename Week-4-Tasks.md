@@ -1,5 +1,5 @@
-** Need to find and list functional issues. What works the way it**
-**should and what does not? Put on wiki.**
+** Need to find and list functional issues. What works the way it
+should and what does not? Put on wiki.**
 
 The two major bugs in the game are in the game start-up screen. The first bug is that when a ship is placed in the start-up screen, it is placed three grid positions up on the y axis. As a result of this, if the user tries to place a ship in the top 3 rows of the grid, it will not allow the placement of the ship, as well as allowing the user to click below the grid to place a ship. The other major bug is that the vertical button located at the top of the set-up screen cannot be pressed. These bugs restrict what the user is capable of in the set-up screen, which impacts the main game.
 
