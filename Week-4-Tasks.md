@@ -1,8 +1,8 @@
-* Need a github account for this project. (Project from last task
-can be used if suitable.) Existing code base can be added.
-* Need github wiki pages to document project details.
-* Need to find and list functional issues. What works the way it
-should and what does not? Put on wiki.
+*** Need to find and list functional issues. What works the way it**
+**should and what does not? Put on wiki.**
+
+The two major bugs in the game are in the game start-up screen. The first bug is that when a ship is placed in the start-up screen, it is placed three grid positions up on the y axis. As a result of this, if the user tries to place a ship in the top 3 rows of the grid, it will not allow the placement of the ship, as well as allowing the user to click below the grid to place a ship. The other major bug is that the vertical button located at the top of the set-up screen cannot be pressed. These bugs restrict what the user is capable of in the set-up screen, which impacts the main game.
+
 * Need a list of all the files, and what each file is for
 (description). Decide where this is stored. Put on wiki.
 * Are some files (code or resources) not being used or not needed?
@@ -17,6 +17,7 @@ next meeting so that we can decide.
 base that we should know about? Someone should check and report.
 * How much of the code has been documented, and once converted
 what needs to be done. Someone should investigate and report.
-* A list should be created to keep track of extensions ideas and
-new features that could be added (not bugs to fix). The work
-should not be done at this stage. 
+*** A list should be created to keep track of extensions ideas and**
+**new features that could be added (not bugs to fix). The work**
+**should not be done at this stage. **
+
