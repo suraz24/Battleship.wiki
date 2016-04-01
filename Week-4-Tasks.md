@@ -21,3 +21,4 @@ what needs to be done. Someone should investigate and report.
 **A list should be created to keep track of extensions ideas and**
 **new features that could be added (not bugs to fix).**
 
+A feature that can be added to this program is a button to exit the game, and return to the main menu, for when the user 
