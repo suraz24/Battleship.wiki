@@ -17,7 +17,8 @@ next meeting so that we can decide.
 base that we should know about? Someone should check and report.
 * How much of the code has been documented, and once converted
 what needs to be done. Someone should investigate and report.
-*** A list should be created to keep track of extensions ideas and**
+
+**A list should be created to keep track of extensions ideas and**
 **new features that could be added (not bugs to fix). The work**
 **should not be done at this stage. **
 
