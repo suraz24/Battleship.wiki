@@ -22,4 +22,4 @@ what needs to be done. Someone should investigate and report.
 **new features that could be added (not bugs to fix).**
 
 A feature that can be added to this program is a button to exit the game, and return to the main menu, for when the user wants to start a new game, in the middle of an ongoing game. It should display a "Game Over" screen, as the user has surrendered to the computer, then return the user to the Main Menu. 
-Another feature would be an Options tab, preferably off the Settings tab
+Another feature would be an Options tab, preferably off the Settings tab, which would allow the user to alter the graphical settings for the game. This would include changing the resolution of the game, along with the size of the window (with a toggle for fullscreen). This could include other settings such as the colour of your team and the enemy team, allowing the user to personalize their own experience.
