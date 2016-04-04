@@ -2,7 +2,7 @@
 
 <h3>Deploying the ships </h3>
 <p> The game is a turn based two player game. At the start of the game the player are asked where they want to deploy their ships. They can pick their ship and click at any squares on the board to place the ships. They can also alter if they the want the ships to be placed horizontally or vertically. This can be achieved by pressing "Spacebar" in the keyboard. The positions of the ship will be displayed on the board using images and the health bar for each ship will be displayed on the bottom left corner of the screens. Below are some snapshots of this would work.</p> 
-
+![Deployment](http://www.wikihow.com/Win-at-Battleship#/Image:Win-at-Battleship-Step-6.jpg)
 
 
 <h3> Taking Turns </h3>
