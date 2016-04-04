@@ -7,7 +7,7 @@
 
 <h3> Taking Turns </h3>
 <p>The player's turn will be indicated by displaying a popup message on the screen. Additionally the player's name will also be highlighted when its their turn.</p>
-![Player Turn](https://lh3.googleusercontent.com/zezcfBCj31FIpu7sr3hwzLNJekr6vC3GL0QxYT3W_OKATohBnMDRj4ooGAnbUSt2i88=h310-rw)
+![Player Turn](https://lh3.googleusercontent.com/D2W-bHekh1H7zbgsLTIzOsgxm4rmp9SI3UWdTAaZwmVKys4d7B1MZYD5RsdL2G1C0A=h900-rw)
 
 <p>The player will then be able to choose a square on the screen which they would like to fire on. This will be indicated by changing the mouse cursor to a target symbol. Once they click, the game then checks if they hit a ship or not.If they hit the popup message is displayed which indicates if they have hit the enemy's ship or not. The screen's below displays the two different scenarios.</p>
 ![Player Hit](http://img.bhs4.com/07/3/0731B2C87E82496D323CC80C2582840399D8DB3B_lis.jpg)
