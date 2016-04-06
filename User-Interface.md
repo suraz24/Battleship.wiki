@@ -17,7 +17,11 @@
 
 <p> When a player hits the right square, the square is then changed to the color red. Whenever its a wrong square it is changed to the light grey to give the player clear indication of where he has clicked already. When the ships take damage the health bar is decreased. If the ship is completely destroyed, it is marked red on both the board as well as the ship's health bar indicator.</p>
 
+![Health Bar](http://www.androidtapp.com/wp-content/uploads/2011/06/iSink-U-My-screen.-My-big-ship-has-been-hit.-Not-good.-550x330.jpg)
+
 <h3> Ending the game</h3>
 <p> To finish the game, one player has to destroy all the ships of opposition. Once this happens, the player is then displayed the end game screen. Here, he can see his score and choose if he/she would like to player another match or quit.
-</p> 
+</p>
+
+![Ending game](http://www.hardcoregaming101.net/darius/darius-wackyend.png) 
 
