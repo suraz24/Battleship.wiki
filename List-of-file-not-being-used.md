@@ -1,5 +1,5 @@
 <h1>Files</h1>
-<p>After review the whole program, I find that all the files are necessary and relate to each other.</p>
+<p>After revise the whole program, I find that all the files are necessary and relate to each other.</p>
 <br/>
 
 <h1>Resources</h1>
