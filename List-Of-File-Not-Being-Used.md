@@ -3,5 +3,5 @@
 <br/>
 
 <h1>Resources</h1>
-<p>Missing Siren.wav.</p>
-<p>In GameResources.vb mentions the sound effect file Siren.wav but there no such file in the resources/sounds folder. That might be missing the file or the code not being used.</p>
+<p>Siren.wav is no longer being used.</p>
+<p>In GameResources.vb mentions the sound effect file Siren.wav but there no such file in the resources/sounds folder. Moreover, in GameController.vb all sound effects are used except siren.wav. Therefore, this sound and any code relate to it must be unnecessary.</p>
