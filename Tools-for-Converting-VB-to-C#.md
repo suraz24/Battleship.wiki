@@ -1,6 +1,3 @@
-* What tools we can use to convert VB code to C# code? Someone (or several) people should investigate and report back next meeting so we can decide and then do the work of converting.
-Zaid 
-
 I have looked into the several tools and also tested some of our VB code in these tools to convert it to C#. The most common problem I found was the number of flaws after the conversion and it is time consuming.  I also read some expert’s views on this and they also seem to suggest that manual conversion is the best but that’s the option we are willing to take. Majority of the tools I looked into has code conversion flaws and also requires to copy, paste, convert and then copy,paste again to create another file.
 
 The tools I looked into are  http://www.developerfusion.com/tools/convert/vb-to-csharp/ http://converter.atomproject.net/
